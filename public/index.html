@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Swathi Kowshik 🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-heart" id="cursorHeart">💗</div>
+
+  <!-- Floating Background Hearts -->
+  <div class="bg-hearts" id="bgHearts"></div>
+
+  <!-- Music Toggle -->
+  <button class="music-btn" id="musicBtn" title="Toggle Music">
+    <span class="music-icon">🎵</span>
+    <span class="music-label">Music</span>
+  </button>
+
+  <!-- Navigation -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-brand">🌸 Swathi</div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+      <li><a href="#wishes" class="nav-link" data-page="wishes">Wishes</a></li>
+      <li><a href="#quotes" class="nav-link" data-page="quotes">Quotes</a></li>
+      <li><a href="#memories" class="nav-link" data-page="memories">Memories</a></li>
+      <li><a href="#surprise" class="nav-link" data-page="surprise">Surprise 🎁</a></li>
+      <li><a href="#finale" class="nav-link" data-page="finale">Finale</a></li>
+    </ul>
+    <div class="nav-toggle" id="navToggle">☰</div>
+  </nav>
+
+  <!-- Pop-up Container -->
+  <div class="popup-overlay" id="popupOverlay"></div>
+  <div class="popup-container" id="popup">
+    <div class="popup-content">
+      <div class="popup-emoji">🌸</div>
+      <p class="popup-message" id="popupMessage"></p>
+      <button class="popup-close" id="popupClose">💕 Aw, thanks!</button>
+    </div>
+  </div>
+
+  <!-- ======================== PAGE: HOME ======================== -->
+  <section class="page active" id="home">
+    <div class="home-bg"></div>
+    <div class="sparkles-container" id="homeSparkles"></div>
+    <div class="home-content">
+      <div class="crown-emoji">👑</div>
+      <h1 class="home-title">
+        <span class="title-line-1">Happy Birthday</span>
+        <span class="title-name typewriter" id="nameTypewriter"></span>
+        <span class="title-emoji">🎉</span>
+      </h1>
+      <p class="home-subtitle">A day as magical as the person celebrating it</p>
+      <div class="home-hearts-row">
+        <span class="heart-bounce">💖</span>
+        <span class="heart-bounce" style="animation-delay:.2s">💕</span>
+        <span class="heart-bounce" style="animation-delay:.4s">💗</span>
+        <span class="heart-bounce" style="animation-delay:.6s">💓</span>
+        <span class="heart-bounce" style="animation-delay:.8s">💝</span>
+      </div>
+      <button class="explore-btn" onclick="navigateTo('wishes')">
+        <span>Explore Your Day</span>
+        <span class="btn-sparkle">✨</span>
+      </button>
+    </div>
+    <div class="scroll-clouds">
+      <div class="cloud cloud-1">☁️</div>
+      <div class="cloud cloud-2">☁️</div>
+      <div class="cloud cloud-3">☁️</div>
+    </div>
+    <!-- Stars -->
+    <div class="stars-field" id="starsField"></div>
+  </section>
+
+  <!-- ======================== PAGE: WISHES ======================== -->
+  <section class="page" id="wishes">
+    <div class="page-bg wishes-bg"></div>
+    <div class="page-inner">
+      <div class="section-header">
+        <div class="section-tag">💌 From the Heart</div>
+        <h2 class="section-title">A Wish for You</h2>
+        <div class="title-deco">✦ ✦ ✦</div>
+      </div>
+
+      <div class="wish-letter">
+        <div class="letter-seal">🌸</div>
+        <div class="letter-body">
+          <p class="letter-greeting">Dearest Swathi Kowshik,</p>
+          <p>On this beautiful day that the universe chose to welcome you into the world, the stars align a little differently — brighter, warmer, softer. Because today is <em>your</em> day. And everything about it is extraordinary, just like you.</p>
+          <p>May this birthday not just be a celebration of the day you were born, but a reminder of the rare and wonderful soul you truly are. You carry within you a quiet strength that the world doesn't always see at first glance — but those who look closely, who pay attention, know that there's a fire in you that nothing can extinguish.</p>
+          <p>May the year ahead open doors you never even thought to knock on. May it bring opportunities dressed as ordinary mornings, miracles disguised as small moments, and joy that sneaks up on you in the most unexpected places. You deserve all of it — every dream, every wish, every quiet moment of peace.</p>
+          <p>May success follow you the way sunlight follows the open sky — naturally, inevitably, brilliantly. Whatever you set your heart on, may you pursue it without hesitation. May you stumble sometimes — because stumbling means you're moving — and may you rise every single time with more grace than before.</p>
+          <p>May you be surrounded always by people who truly see you, who celebrate you not just today but every day. May you find peace in who you are, excitement in who you're becoming, and pride in how far you've already come.</p>
+          <p>The world is better, warmer, and more colorful because you exist in it. Don't ever let anyone make you forget that — not even yourself.</p>
+          <p class="letter-closing">Here's to you, Swathi — to your light, your laughter, your limitless future. 🌟</p>
+          <p class="letter-signature">With warmth and all good wishes, Always 💕</p>
+        </div>
+      </div>
+
+      <!-- Floating Quote Cards -->
+      <div class="quote-cards-row">
+        <div class="mini-quote-card" style="--delay:0s">
+          <div class="mini-quote-icon">🌟</div>
+          <p>"Your journey is just beginning, and it's already beautiful."</p>
+        </div>
+        <div class="mini-quote-card" style="--delay:.3s">
+          <div class="mini-quote-icon">🦋</div>
+          <p>"Growth looks good on you."</p>
+        </div>
+        <div class="mini-quote-card" style="--delay:.6s">
+          <div class="mini-quote-icon">✨</div>
+          <p>"The best is truly yet to come."</p>
+        </div>
+      </div>
+
+      <!-- Wishes Form -->
+      <div class="wish-form-section">
+        <h3>Leave Your Wishes 💌</h3>
+        <div class="wish-form">
+          <input type="text" id="wishName" placeholder="Your Name 🌸" class="form-input" />
+          <textarea id="wishMessage" placeholder="Write a birthday wish for Swathi..." class="form-textarea"></textarea>
+          <button class="form-submit-btn" onclick="submitWish()">Send Wishes 💕</button>
+        </div>
+        <div class="wishes-wall" id="wishesWall"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PAGE: QUOTES ======================== -->
+  <section class="page" id="quotes">
+    <div class="page-bg quotes-bg"></div>
+    <div class="page-inner">
+      <div class="section-header">
+        <div class="section-tag">💫 Words of Light</div>
+        <h2 class="section-title">Quotes for Your Journey</h2>
+        <div class="title-deco">✦ ✦ ✦</div>
+      </div>
+
+      <div class="quotes-filter">
+        <button class="filter-btn active" onclick="filterQuotes('all', this)">All ✨</button>
+        <button class="filter-btn" onclick="filterQuotes('strength', this)">Strength 💪</button>
+        <button class="filter-btn" onclick="filterQuotes('dreams', this)">Dreams 🌙</button>
+        <button class="filter-btn" onclick="filterQuotes('success', this)">Success 🏆</button>
+        <button class="filter-btn" onclick="filterQuotes('happiness', this)">Happiness 🌸</button>
+        <button class="filter-btn" onclick="filterQuotes('courage', this)">Courage 🦁</button>
+      </div>
+
+      <div class="quotes-grid" id="quotesGrid">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PAGE: MEMORIES ======================== -->
+  <section class="page" id="memories">
+    <div class="page-bg memories-bg"></div>
+    <div class="page-inner">
+      <div class="section-header">
+        <div class="section-tag">🌺 Beautiful Horizons</div>
+        <h2 class="section-title">A World of Possibilities</h2>
+        <div class="title-deco">✦ ✦ ✦</div>
+      </div>
+
+      <div class="memories-grid">
+        <div class="memory-card" style="--hue:340deg">
+          <div class="memory-visual">🌸</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">Beautiful moments ahead</p>
+            <span class="memory-sub">Every petal tells a story</span>
+          </div>
+        </div>
+        <div class="memory-card" style="--hue:280deg">
+          <div class="memory-visual">🌅</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">New sunrises, new beginnings</p>
+            <span class="memory-sub">Every dawn is your fresh start</span>
+          </div>
+        </div>
+        <div class="memory-card" style="--hue:320deg">
+          <div class="memory-visual">🦋</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">Your journey is just beginning</p>
+            <span class="memory-sub">Transformation is already happening</span>
+          </div>
+        </div>
+        <div class="memory-card" style="--hue:350deg">
+          <div class="memory-visual">🌟</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">Your light shines uniquely</p>
+            <span class="memory-sub">No star burns quite like yours</span>
+          </div>
+        </div>
+        <div class="memory-card" style="--hue:310deg">
+          <div class="memory-visual">🌙</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">Even in darkness, you glow</p>
+            <span class="memory-sub">The moon doesn't stop for clouds</span>
+          </div>
+        </div>
+        <div class="memory-card" style="--hue:0deg">
+          <div class="memory-visual">🌊</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">Oceans of possibility await</p>
+            <span class="memory-sub">Dive in — the water is beautiful</span>
+          </div>
+        </div>
+        <div class="memory-card large-card" style="--hue:330deg">
+          <div class="memory-visual big">🌺</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">You are in full bloom</p>
+            <span class="memory-sub">This is your season, Swathi. The world is watching you flourish.</span>
+          </div>
+        </div>
+        <div class="memory-card" style="--hue:260deg">
+          <div class="memory-visual">🏔️</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">Every summit you dream of</p>
+            <span class="memory-sub">One step at a time, you'll get there</span>
+          </div>
+        </div>
+        <div class="memory-card" style="--hue:20deg">
+          <div class="memory-visual">🌈</div>
+          <div class="memory-overlay">
+            <p class="memory-caption">After every storm, color</p>
+            <span class="memory-sub">Your rainbow is always coming</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PAGE: SURPRISE ======================== -->
+  <section class="page" id="surprise">
+    <div class="page-bg surprise-bg"></div>
+    <div class="page-inner">
+      <div class="section-header">
+        <div class="section-tag">🎁 A Little Magic</div>
+        <h2 class="section-title">Your Surprises Await!</h2>
+        <div class="title-deco">✦ ✦ ✦</div>
+      </div>
+
+      <p class="surprise-intro">Click, tap, discover — the magic is all for you ✨</p>
+
+      <div class="surprise-grid">
+        <!-- Confetti Bomb -->
+        <div class="surprise-card" onclick="triggerConfetti(this)">
+          <div class="surprise-icon">🎊</div>
+          <h3>Confetti Blast!</h3>
+          <p>Tap me for a celebration explosion</p>
+          <div class="surprise-hint">Click!</div>
+        </div>
+
+        <!-- Heart Burst -->
+        <div class="surprise-card" onclick="triggerHeartBurst(event)">
+          <div class="surprise-icon">💖</div>
+          <h3>Heart Burst</h3>
+          <p>Unleash a shower of hearts</p>
+          <div class="surprise-hint">Click!</div>
+        </div>
+
+        <!-- Secret Message -->
+        <div class="surprise-card secret-card" id="secretCard" onclick="revealSecret()">
+          <div class="surprise-icon">🔐</div>
+          <h3>Secret Message</h3>
+          <p>There's something hidden here for you...</p>
+          <div class="surprise-hint lock-hint">Click to unlock!</div>
+        </div>
+
+        <!-- Random Wish -->
+        <div class="surprise-card" onclick="fetchSurpriseMessage(this)">
+          <div class="surprise-icon">🌟</div>
+          <h3>Magic Wish</h3>
+          <p>Tap for a surprise message from the universe</p>
+          <div class="surprise-hint">Click!</div>
+        </div>
+
+        <!-- Spinning cake -->
+        <div class="surprise-card cake-card" onclick="blowCandles()">
+          <div class="surprise-icon cake-spin" id="cakeEmoji">🎂</div>
+          <h3>Make a Wish!</h3>
+          <p>Click to blow the candles!</p>
+          <div class="candles-row" id="candlesRow">
+            <span class="candle">🕯️</span>
+            <span class="candle">🕯️</span>
+            <span class="candle">🕯️</span>
+          </div>
+        </div>
+
+        <!-- Photo Booth -->
+        <div class="surprise-card" onclick="showPhotoMessage()">
+          <div class="surprise-icon">📸</div>
+          <h3>Birthday Snapshot</h3>
+          <p>A beautiful frame just for today</p>
+          <div class="surprise-hint">Click!</div>
+        </div>
+      </div>
+
+      <!-- Heart Clicker Game -->
+      <div class="heart-game">
+        <h3 class="game-title">💗 Click all the hearts to unlock a message!</h3>
+        <div class="heart-grid" id="heartGrid"></div>
+        <div class="unlock-message" id="unlockMessage" style="display:none">
+          <div class="unlock-inner">
+            <div class="unlock-emoji">🎉💖🎉</div>
+            <p>You found them all! Here's your special message:</p>
+            <blockquote>"Swathi, you are the kind of person the world needs more of. Kind, brilliant, resilient, and endlessly beautiful — inside and out. Happy Birthday! 🌸"</blockquote>
+          </div>
+        </div>
+      </div>
+
+      <!-- Confetti Canvas -->
+      <canvas id="confettiCanvas" style="position:fixed;top:0;left:0;pointer-events:none;z-index:9999;width:100%;height:100%"></canvas>
+    </div>
+  </section>
+
+  <!-- ======================== PAGE: FINALE ======================== -->
+  <section class="page" id="finale">
+    <div class="page-bg finale-bg"></div>
+    <div class="finale-stars" id="finaleStars"></div>
+    <div class="page-inner finale-inner">
+      <div class="section-header">
+        <div class="section-tag">💌 Final Words</div>
+        <h2 class="section-title glow-title">To You, Always</h2>
+      </div>
+
+      <div class="finale-content">
+        <div class="finale-emoji-ring">
+          <span>🌸</span><span>💫</span><span>🦋</span><span>✨</span><span>🌟</span><span>💕</span><span>🌙</span><span>🎆</span>
+        </div>
+
+        <div class="finale-message">
+          <p class="finale-para">Swathi Kowshik — this world has always been waiting for someone exactly like you. Not a copy, not a version, not a reflection — <em>you</em>, exactly as you are, exactly as you're becoming.</p>
+
+          <p class="finale-para">May your dreams never shrink to fit the expectations of others. May you always have the courage to dream just a little bigger than what seems possible — because that is precisely where the extraordinary lives. Just beyond the edge of "possible."</p>
+
+          <p class="finale-para">May success find you not just in the milestones that the world can see, but in the quiet moments of growth that only you will know — the day you chose yourself, the moment you didn't give up, the morning you woke up and decided to keep going anyway.</p>
+
+          <p class="finale-para">May happiness be your natural state — not the fleeting kind that comes and goes — but the deep, settled kind that sits in your chest like warm sunlight. The kind that no season can take away.</p>
+
+          <p class="finale-para">May peace follow you everywhere. May every room you walk into feel lighter because of your presence. May you always know, without doubt, how precious and powerful you truly are.</p>
+
+          <div class="finale-divider">✦ ✦ ✦ ✦ ✦</div>
+
+          <p class="finale-closing-line glow-text">Here's to you, Swathi — the one the stars wrote stories about before you even knew your own name.</p>
+        </div>
+
+        <div class="finale-big-message">
+          <div class="big-msg-text typewriter-big" id="bigMsgTypewriter"></div>
+        </div>
+
+        <div class="finale-actions">
+          <button class="finale-btn" onclick="navigateTo('home')">
+            🏠 Start Over
+          </button>
+          <button class="finale-btn primary" onclick="triggerFinaleCelebration()">
+            🎆 Celebrate!
+          </button>
+        </div>
+
+        <!-- Easter Egg -->
+        <div class="easter-egg" id="easterEgg" title="🤫 Psst... click me!">🌸</div>
+      </div>
+    </div>
+    <canvas id="finaleCanvas" style="position:fixed;top:0;left:0;pointer-events:none;z-index:9999;width:100%;height:100%"></canvas>
+  </section>
+
+  <!-- Audio element (will auto-generate tones or use external -->
+  <audio id="bgMusic" loop preload="none">
+    <!-- Soft background audio - placeholder. Users can add an mp3 -->
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/surprises.js"></script>
+</body>
+</html>
